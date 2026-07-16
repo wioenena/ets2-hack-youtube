@@ -1,0 +1,10 @@
+root = true
+
+[*]
+charset = utf-8
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+[*.{yml,yaml,c,cpp,h,hpp,clang*,json}]
+tab_width = 2
+indent_size = 2
